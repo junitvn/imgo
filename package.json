@@ -1,0 +1,35 @@
+{
+  "name": "imgo",
+  "version": "1.0.0",
+  "description": "Compress and convert images to web-friendly formats (WebP, PNG, JPEG) right from your terminal",
+  "type": "module",
+  "main": "lib/processor.js",
+  "bin": {
+    "imgo": "bin/imgo.js"
+  },
+  "keywords": [
+    "image",
+    "compress",
+    "convert",
+    "webp",
+    "png",
+    "jpeg",
+    "heic",
+    "optimization",
+    "cli"
+  ],
+  "author": "Lam Nguyen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.5",
+    "commander": "^12.1.0",
+    "glob": "^11.0.0",
+    "heic-convert": "^2.1.0",
+    "ora": "^8.1.0",
+    "sharp": "^0.33.5"
+  }
+}
